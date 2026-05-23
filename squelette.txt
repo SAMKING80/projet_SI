@@ -1,0 +1,23 @@
+gestion_archives/
+│
+├── config/
+│   └── config.php             # Connexion PDO à la base de données
+│
+├── models/
+│   └── DocumentManager.php    # Logique métier et requêtes SQL (Le Cerveau)
+│
+├── views/
+│   └── dashboard_view.php     # Interface utilisateur HTML / Bootstrap
+│
+├── assets/
+│   └── style.css          # Styles personnalisés (optionnel)
+│   └── app.js             # Scripts JS (optionnel)
+│
+├── categories_tableau_gestion.sql # base de données
+│
+└── index.php                  # Contrôleur principal et point d'entrée
+
+
+http://localhost/projet%20SI/gestion_des_archives/views/dashboard_view.php
+
+

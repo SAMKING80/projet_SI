@@ -1,0 +1,86 @@
+/* Variables de couleur pour une maintenance facile */
+:root {
+    --primary-color: #2b579a;    /* Bleu institutionnel */
+    --secondary-color: #6c757d;  /* Gris neutre */
+    --success-color: #107c41;    /* Vert "Actif" */
+    --warning-color: #d83b01;    /* Orange "Intermédiaire" */
+    --danger-color: #a80000;     /* Rouge "À détruire" */
+    --bg-light: #f3f2f1;
+}
+
+body {
+    background-color: var(--bg-light) !important;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #323130;
+}
+
+/* Personnalisation de la barre de navigation */
+.navbar {
+    background-color: var(--primary-color) !important;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Amélioration des cartes de l'interface */
+.card {
+    border: none !important;
+    border-radius: 8px !important;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08) !important;
+}
+
+/* Tableaux de données lisibles */
+.table {
+    background-color: #ffffff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.table th {
+    background-color: #faf9f8;
+    color: #605e5c;
+    font-weight: 600;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 0.5px;
+    border-bottom: 2px solid #edebe9 !important;
+}
+
+/* Ligne sélectionnée dynamiquement par JavaScript */
+.table-row-selected {
+    background-color: #f3f2f1 !important;
+    border-left: 4px solid var(--primary-color);
+}
+
+/* Badges d'état stylisés */
+.badge {
+    padding: 6px 12px !important;
+    font-weight: 500 !important;
+    border-radius: 12px !important;
+}
+
+.badge-courant { background-color: #dff6dd !important; 
+    color: #107c41 !important; 
+    font-weight: 600; }
+.badge-intermediaire { background-color: #fff4ce !important; 
+    color: #794500 !important; 
+    font-weight: 600; }
+.badge-definitif { background-color: #deecf9 !important; 
+    color: #0078d4 !important; 
+    font-weight: 600; }
+.badge-destruction { background-color: #fde7e9 !important; 
+    color: #a80000 !important; 
+    font-weight: 600; }
+.btn-retour-scolarite {
+    background-color: #ffffff !important;
+    color: #2b579a !important;
+    border: 1px solid #2b579a !important;
+    font-weight: 500;
+    transition: all 0.2s ease-in-out;
+}
+.btn-retour-scolarite:hover {
+    background-color: #2b579a !important;
+    color: #ffffff !important;
+}
